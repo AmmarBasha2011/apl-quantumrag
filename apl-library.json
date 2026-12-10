@@ -1,20 +1,20 @@
 {
-  "name": "quantumrag",
-  "package": "quantumrag",
-  "version": "1.0.0",
-  "title": "مكتبة quantumrag للغة APL",
-  "description": "مكتبة quantumrag للغة APL. كلمات عربية للغة APL تلف حزمة quantumrag.",
-  "entry": "quantumrag_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "quantumrag"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "quantumrag"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-quantumrag"
+ "name": "quantumrag",
+ "package": "quantumrag",
+ "version": "1.0.0",
+ "title": "مكتبة quantumrag للغة APL",
+ "description": "محرّك استرجاع معزّز للوثائق بأسماء عربية: الفهرسة والاستعلام والبثّ.",
+ "entry": "quantumrag_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "quantumrag"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "quantumrag"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-quantumrag"
 }
